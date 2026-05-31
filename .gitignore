@@ -1,0 +1,21 @@
+# 忽略所有叫 data 的文件夹
+**/data/
+
+# 忽略所有以 Logs、logs、log 结尾的文件夹
+**/Logs/
+**/logs/
+**/log/
+
+# 忽略所有 .pth 模型文件
+*.pth
+
+# 额外帮你忽略 PyTorch / Python 常用垃圾文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.bak
+*.swp
+.DS_Store
+.idea/
+.vscode/
